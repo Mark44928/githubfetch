@@ -4,6 +4,8 @@ Customizable neofetch-like tool in C that fetches your GitHub account and prints
 
 Zero C dependencies. Uses `curl` (or any PATH-compatible curl) for HTTPS and your existing GitHub CLI login (`gh auth token`) or `GH_TOKEN` / `GITHUB_TOKEN`.
 
+![githubfetch (terminal)](docs/screenshot-term.png)
+
 ## Build
 
 ```sh
