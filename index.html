@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="githubfetch (ghfetch): a customizable neofetch-like C tool that prints your GitHub account — profile, stats, top languages, repos and recent activity — in the terminal. Zero C dependencies.">
+<title>githubfetch — your GitHub account in the terminal</title>
+<style>
+:root{--bg:#0b1220;--panel:#111827;--fg:#e2e8f0;--muted:#94a3b8;--accent:#22d3ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;padding:32px 20px}
+main{max-width:760px;margin:0 auto}
+h1{font-size:1.7rem;margin:0 0 .2em}
+h1 code{color:var(--accent)}
+p.sub{color:var(--muted);margin:0 0 1.6em}
+pre{background:var(--panel);border:1px solid #1f2937;border-radius:10px;padding:14px 16px;overflow:auto;font-size:13px;line-height:1.5}
+code{font-family:ui-monospace,Menlo,Consolas,monospace}
+h2{font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:1.8em 0 .6em}
+a{color:var(--accent)}
+ul{margin:.4em 0;padding-left:1.2em}
+footer{margin-top:2.2em;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<h1>githubfetch <code>(ghfetch)</code></h1>
+<p class="sub">A customizable neofetch-like tool in C that prints your GitHub account — profile, stats, top languages, repositories and recent activity — right in the terminal. Zero C dependencies; HTTPS via curl, auth via <code>gh auth token</code> or <code>GH_TOKEN</code>.</p>
+
+<h2>Sample output</h2>
+<pre><code>Mark44928@github
+-------------------
+Name         Markzz!?
+Bio          Termux native. Dependency-free CLI/TUI tools, games, calculators, themes...
+Repos        40 public (41 fetched: 29 own, 12 forks, 0 archived)
+Code         33 stars  |  1 forks  |  0 open issues
+Languages    Python (9, 22%)  |  Shell (6, 15%)  |  JavaScript (6, 15%)  |  C++ (4, 10%)
+PlusaChess   0 stars  0 forks  C++  2026-12-21  -  Terminal chess in C++17 for Termux...
+Activity     PushEvent x49  |  CreateEvent x1</code></pre>
+
+<h2>Install</h2>
+<pre><code>make
+make install PREFIX="$PREFIX"   # Termux: pkg install curl</code></pre>
+
+<h2>Usage</h2>
+<pre><code>ghfetch                    # neofetch layout with ASCII art
+ghfetch --plain            # no art, no colors
+ghfetch --compact          # tight output, fewer repos
+ghfetch -n 5 --sort stars  # top 5 repositories by stars
+ghfetch --modules header,stats,languages
+ghfetch --json             # machine-readable data</code></pre>
+
+<h2>Links</h2>
+<ul>
+<li><a href="https://github.com/Mark44928/githubfetch">Source</a> · <a href="https://github.com/Mark44928/githubfetch#readme">README</a> · <a href="https://github.com/Mark44928">GitHub profile</a></li>
+</ul>
+
+<footer>MIT · single-file C11 (<code>src/ghfetch.c</code>) · part of the Mark44928 family</footer>
+</main>
+</body>
+</html>
